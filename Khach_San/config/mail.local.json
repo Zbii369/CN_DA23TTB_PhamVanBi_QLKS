@@ -1,0 +1,26 @@
+{
+    "hotel_inboxes": [
+        "111",
+        "ơn",
+        "bạn",
+        "đã",
+        "tin",
+        "tưởng",
+        "sử",
+        "dụng",
+        "dịch",
+        "vụ",
+        "của",
+        "chúng",
+        "tôi.!"
+    ],
+    "from_name": "Sài Gòn Star Hotel",
+    "smtp": {
+        "enabled": true,
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "encryption": "tls",
+        "username": "phambii205@gmail.com",
+        "password": "krqw wrby macs ovrm"
+    }
+}
